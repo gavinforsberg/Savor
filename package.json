@@ -1,0 +1,14 @@
+{
+  "name":"savor-cookbook",
+  "version":"2.0.0",
+  "description":"Savor desktop recipe book with local SQLite storage",
+  "productName":"Savor",
+  "private":true,
+  "main":"main.cjs",
+  "scripts":{
+    "start":"electron .",
+    "test":"node --test tests/parse.test.cjs tests/storage.test.cjs",
+    "stage":"node tools/stage.cjs"
+  },
+  "devDependencies":{"electron":"45.8.0","playwright":"^1.58.0"}
+}

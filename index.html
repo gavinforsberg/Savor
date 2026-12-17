@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Savor — Recipe book</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="top"></div>
+
+<main>
+  <div class="page">
+    <header id="toolbar"></header>
+    <div id="view"></div>
+  </div>
+</main>
+<dialog id="dialog" aria-labelledby="modalTitle"></dialog>
+
+<div id="toast" role="status"></div>
+<script src="icons.js"></script>
+<script src="parse.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
