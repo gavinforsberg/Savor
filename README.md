@@ -2,6 +2,12 @@
 
 Savor is an offline recipe book for Windows 11 and macOS. Paste a recipe from your notes or a website, review the ingredients and steps, and save it to your own cookbook. No account or server is required.
 
+**[Download Savor 2.0.0 for Mac](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Mac-Universal.zip)** · macOS 13 or later · Apple silicon and Intel
+
+Open the ZIP in Finder, drag **Savor.app** to **Applications**, then open it from there. The app is not notarized, so macOS may warn or block launch.
+
+Cloning the repository gives you the source files. For the desktop app, use the download above. To run your clone with Node.js, see [Development](#development).
+
 ## Getting started
 
 A new library starts empty. Choose **Paste recipe** to review copied text or **New recipe** for a blank form. Put each ingredient and direction on its own line. A web address on a separate line is saved as a reference. Savor doesn't fetch webpages.
@@ -15,7 +21,7 @@ A new library starts empty. Choose **Paste recipe** to review copied text or **N
 | System | Package | Installation |
 | --- | --- | --- |
 | Windows 11 x64 | `Savor-Windows-x64-Setup.exe` | Run Setup, then open Savor from Start. |
-| macOS 13+ on Apple silicon or Intel | `Savor-Mac-Universal.zip` | Extract in Finder and copy Savor.app to Applications. |
+| macOS 13+ on Apple silicon or Intel | [Savor-Mac-Universal.zip](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Mac-Universal.zip) | Extract in Finder and copy Savor.app to Applications. |
 
 The desktop builds are unsigned by a distribution publisher and the Mac app is not notarized. Your operating system may warn or block launch.
 
