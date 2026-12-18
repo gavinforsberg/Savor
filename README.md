@@ -2,11 +2,16 @@
 
 Savor is an offline recipe book for Windows 11 and macOS. Paste a recipe from your notes or a website, review the ingredients and steps, and save it to your own cookbook. No account or server is required.
 
-**[Download Savor 2.0.0 for Mac](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Mac-Universal.zip)** · macOS 13 or later · Apple silicon and Intel
+## Download Savor 2.0.0
 
-Open the ZIP in Finder, drag **Savor.app** to **Applications**, then open it from there. The app is not notarized, so macOS may warn or block launch.
+| System | Download | Installation |
+| --- | --- | --- |
+| Windows 11 x64 | [Windows installer (.exe)](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Windows-x64-Setup.exe) | Run Setup, then open **Savor** from Start. |
+| macOS 13+ on Apple silicon or Intel | [Mac universal app (.zip)](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Mac-Universal.zip) | Open the ZIP in Finder and drag **Savor.app** to **Applications**. |
 
-Cloning the repository gives you the source files. For the desktop app, use the download above. To run your clone with Node.js, see [Development](#development).
+These builds have no publisher signature, and the Mac app is not notarized. Your operating system may warn or block launch. See the [release notes and SHA-256 checksums](https://github.com/gavinforsberg/Savor/releases/tag/v2.0.0).
+
+Cloning the repository gives you the source files. To run your clone with Node.js, see [Development](#development).
 
 ## Getting started
 
@@ -15,15 +20,6 @@ A new library starts empty. Choose **Paste recipe** to review copied text or **N
 - **Find a recipe.** Press `/` to search by title or ingredient. Use the arrow beside **All recipes** to filter by category. Use the heart to save a favorite.
 - **Plan a shopping trip.** Check off ingredients you already have. Choose **Add to shopping list** to review the rest.
 - **Cook.** Select **Cook mode** to see one step at a time. Use the arrow keys to navigate and Escape to return. Recipe checkmarks reset when you leave a recipe. Shopping items stay until removed.
-
-## Install a desktop build
-
-| System | Package | Installation |
-| --- | --- | --- |
-| Windows 11 x64 | `Savor-Windows-x64-Setup.exe` | Run Setup, then open Savor from Start. |
-| macOS 13+ on Apple silicon or Intel | [Savor-Mac-Universal.zip](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Mac-Universal.zip) | Extract in Finder and copy Savor.app to Applications. |
-
-The desktop builds are unsigned by a distribution publisher and the Mac app is not notarized. Your operating system may warn or block launch.
 
 ## Privacy, transfers and recovery
 
