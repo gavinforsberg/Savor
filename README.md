@@ -2,9 +2,13 @@
 
 Savor is an offline recipe book for Windows 11 and macOS. Paste a recipe from your notes or a website, review the ingredients and steps, and save it to your own cookbook. No account or server is required.
 
-## Download Savor 2.0.0
+[![Latest release](https://img.shields.io/github/v/release/gavinforsberg/Savor)](https://github.com/gavinforsberg/Savor/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-037c61)](LICENSE)
+[![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-3167ed)](#install)
 
-| System | Download | Installation |
+## Install
+
+| Savor 2.0.0 | Download | Installation |
 | --- | --- | --- |
 | Windows 11 x64 | [Windows installer (.exe)](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Windows-x64-Setup.exe) | Run Setup, then open **Savor** from Start. |
 | macOS 13+ on Apple silicon or Intel | [Mac universal app (.zip)](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Mac-Universal.zip) | Open the ZIP in Finder and drag **Savor.app** to **Applications**. |
@@ -58,3 +62,7 @@ Builds go to `dist/v2/`. The packaging scripts use an explicit list of app files
 After building on Windows, run `node tests/desktop.cjs` and `node tests/ui.cjs`. Both use temporary profiles. The UI test redirects native file pickers to temporary files.
 
 The bundled Lucide icon subset is covered by [its license](lucide-LICENSE.txt).
+
+## License
+
+Savor is available under the [MIT License](LICENSE).
