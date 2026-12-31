@@ -1,6 +1,6 @@
 {
   "name":"savor-cookbook",
-  "version":"2.0.0",
+  "version":"2.1.0",
   "description":"Savor desktop recipe book with local SQLite storage",
   "productName":"Savor",
   "private":true,

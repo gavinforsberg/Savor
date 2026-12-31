@@ -76,8 +76,17 @@ else{
   app.on('window-all-closed',()=>{if(process.platform!=='darwin')app.quit()});
   app.whenReady().then(()=>{
     session.defaultSession.setPermissionRequestHandler((_web,permission,cb)=>cb(permission==='screen-wake-lock'));
-    Menu.setApplicationMenu(process.platform==='darwin'?Menu.buildFromTemplate([{role:'appMenu'},{role:'editMenu'},{label:'View',submenu:[{role:'resetZoom'},{role:'zoomIn'},{role:'zoomOut'},{role:'togglefullscreen'}]},{role:'windowMenu'}]):null);
+    Menu.setApplicationMenu(process.platform==='darwin'?Menu.buildFromTemplate([{role:'appMenu'},{role:'editMenu'},{label:'View',submenu:[{role:'resetZoom'},{role:'zoomIn'},{role:'zoomOut'},{role:'togglefullscreen'}]},{role:'windowMenu'}]):process.platform==='win32'?Menu.buildFromTemplate([{label:'Help', submenu:[{label:'Check for Updates',click:checkForUpdates}]}]):null);
     create();
     app.on('activate',()=>{if(!win)create()});
   });
+}
+
+function checkForUpdates() {
+  const updater = path.join(path.dirname(process.execPath), 'Savor.Update.exe');
+  const child = require('node:child_process').spawn(updater, [String(process.pid)], {
+    detached: true, stdio: 'ignore'
+  });
+  child.once('error', () => dialog.showErrorBox('Check for Updates', 'Use the packaged Windows release to check for updates.'));
+  child.unref();
 }

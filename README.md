@@ -8,12 +8,14 @@ Savor is an offline recipe book for Windows 11 and macOS. Paste a recipe from yo
 
 ## Install
 
-| Savor 2.0.0 | Download | Installation |
+| Savor 2.1.0 | Download | Installation |
 | --- | --- | --- |
-| Windows 11 x64 | [Windows installer (.exe)](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Windows-x64-Setup.exe) | Run Setup, then open **Savor** from Start. |
-| macOS 13+ on Apple silicon or Intel | [Mac universal app (.zip)](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Mac-Universal.zip) | Open the ZIP in Finder and drag **Savor.app** to **Applications**. |
+| Windows 11 x64 | [Windows installer (.exe)](https://github.com/gavinforsberg/Savor/releases/download/v2.1.0/Savor-Windows-x64-Setup.exe) | Run Setup, then open **Savor** from Start. |
+| macOS (2.0.0) 13+ on Apple silicon or Intel | [Mac universal app (.zip)](https://github.com/gavinforsberg/Savor/releases/download/v2.0.0/Savor-Mac-Universal.zip) | Open the ZIP in Finder and drag **Savor.app** to **Applications**. |
 
-These builds have no publisher signature, and the Mac app is not notarized. Your operating system may warn or block launch. See the [release notes and SHA-256 checksums](https://github.com/gavinforsberg/Savor/releases/tag/v2.0.0).
+**Windows updates** · Choose **Help → Check for Updates** in Savor 2.1.0 or later. The app checks GitHub only on request. Confirm the download, then save your work and exit Savor when prompted. The updater verifies the signed release manifest and the download’s SHA-256 hash before starting Windows Setup. Older versions need a manual download first.
+
+These builds have no publisher signature, and the Mac app is not notarized. Your operating system may warn or block launch. See the [release notes and SHA-256 checksums](https://github.com/gavinforsberg/Savor/releases/tag/v2.1.0).
 
 Cloning the repository gives you the source files. To run your clone with Node.js, see [Development](#development).
 
@@ -39,6 +41,8 @@ Use **File → Export backup** to transfer a copy between devices. On the destin
 Up to seven daily recovery copies are retained. Savor writes a copy on the first save of the day and refreshes it when you close the app normally. Choose **File → Import recovery copy** to recover one. The database and JSON backups are unencrypted and may include deleted recipes. Keep exports outside your source checkout. The [example backup](examples/empty-cookbook.json) contains no recipes or shopping items.
 
 ## Development
+
+See [Windows update signing](updates/README.md) before publishing a release.
 
 Use Node.js 24 and npm. From the repository root run
 
